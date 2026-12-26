@@ -1,0 +1,41 @@
+PAINEL DE CAMPANHAS - APP INSTALÁVEL (dados salvos no próprio aparelho)
+
+CONTEÚDO DA PASTA
+  index.html              o app inteiro (inclui adversários, ambientes, itens e plantas)
+  manifest.webmanifest    faz o navegador reconhecer como aplicativo
+  sw.js                   permite abrir sem internet
+  icon*.png / icon.svg    ícones
+
+USAR NO COMPUTADOR (mais simples)
+  Dê dois cliques em index.html. Abre no navegador e já funciona.
+  Os dados ficam guardados no navegador que você usou. Use sempre o mesmo.
+
+USAR NO CELULAR COMO APLICATIVO
+  O celular precisa abrir o app por um endereço (link). Hospede a pasta de graça:
+
+  Opção A - Netlify (mais fácil, sem conta de programador)
+    1. Entre em app.netlify.com/drop
+    2. Arraste esta pasta inteira para a página
+    3. Você recebe um link. Abra no celular.
+
+  Opção B - GitHub Pages ou Cloudflare Pages
+    Crie um repositório, envie estes arquivos e ative o Pages nas configurações.
+
+  Depois de abrir o link no celular:
+    Android (Chrome): menu ⋮ > "Instalar app" ou "Adicionar à tela inicial"
+    iPhone (Safari): botão Compartilhar > "Adicionar à Tela de Início"
+
+  O botão voltar do celular volta pelas telas do painel. Na tela inicial, ele sai do app.
+
+BACKUP (importante)
+  Na tela inicial, "Exportar backup" gera um arquivo com tudo (campanhas, cenários, fichas e imagens).
+  "Importar backup" restaura, inclusive em outro aparelho. Os dados NÃO sincronizam sozinhos
+  entre aparelhos. Se limparem os dados do navegador, a campanha some, então exporte de vez em quando.
+
+ATUALIZAR O APP
+  Troque os arquivos na hospedagem. Quem já instalou recebe a versão nova ao abrir duas vezes.
+  Os dados guardados no aparelho não são apagados.
+
+AVISO DE LICENÇA
+  Os adversários, ambientes e itens vêm do SRD de Daggerheart (Darrington Press), traduzidos.
+  Se publicar o link, mantenha os créditos da licença do SRD visíveis.
